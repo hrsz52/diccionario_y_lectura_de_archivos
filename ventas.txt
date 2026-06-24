@@ -1,0 +1,9 @@
+García;enero;320000
+Pérez;enero;415000
+González;enero;280000
+García;febrero;350000
+Pérez;febrero;390000
+González;febrero;310000
+García;marzo;410000
+Pérez;marzo;370000
+González;marzo;295000

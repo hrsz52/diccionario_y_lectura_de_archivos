@@ -1,0 +1,8 @@
+producto,ingreso
+café,3200
+leche,950
+pan,500
+jugo,1100
+yogur,850
+queso,2400
+mantequilla,1800

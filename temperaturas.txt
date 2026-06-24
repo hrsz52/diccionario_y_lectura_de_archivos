@@ -1,0 +1,7 @@
+Santiago:8:27
+Valparaíso:12:22
+Concepción:6:18
+Antofagasta:14:28
+Temuco:4:15
+Arica:18:32
+Puerto Montt:3:13

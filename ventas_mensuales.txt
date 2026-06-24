@@ -1,0 +1,5 @@
+enero,150000
+febrero,200000
+marzo,175000
+abril,220000
+mayo,190000

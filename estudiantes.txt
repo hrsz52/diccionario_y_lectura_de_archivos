@@ -1,0 +1,8 @@
+Ana,6.5
+Luis,4.2
+Marta,5.9
+Pedro,3.8
+Sofía,6.1
+Carlos,2.9
+Valentina,5.4
+Diego,4.8

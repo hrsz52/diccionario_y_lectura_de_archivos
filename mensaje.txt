@@ -1,0 +1,7 @@
+El aprendizaje de la programacion requiere practica constante.
+Cada error es una oportunidad para entender mejor el problema.
+Python es un lenguaje claro y legible por diseno.
+Leer archivos es una habilidad fundamental en cualquier lenguaje.
+Los bucles y las condiciones son la base de toda logica.
+Con paciencia y dedicacion cualquier problema tiene solucion.
+La programacion nos enseña a pensar de forma estructurada.

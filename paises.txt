@@ -1,0 +1,10 @@
+Chile,Santiago
+Argentina,Buenos Aires
+Perú,Lima
+Colombia,Bogotá
+Brasil,Brasilia
+Uruguay,Montevideo
+Bolivia,Sucre
+Paraguay,Asunción
+Venezuela,Caracas
+Ecuador,Quito
